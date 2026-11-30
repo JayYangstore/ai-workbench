@@ -1,5 +1,5 @@
 {
-  "queried_at": "2026-11-30 23:44:14",
+  "queried_at": "2026-12-01 00:15:14",
   "deepseek": {
     "ok": true,
     "currency": "CNY",
@@ -39,7 +39,7 @@
         {
           "start_time": 1796050410840,
           "end_time": 1796068410840,
-          "remains_time": 14956280,
+          "remains_time": 13096416,
           "current_interval_total_count": 0,
           "current_interval_usage_count": 0,
           "model_name": "general",
@@ -47,7 +47,7 @@
           "current_weekly_usage_count": 0,
           "weekly_start_time": 1796009428550,
           "weekly_end_time": 1796614228550,
-          "weekly_remains_time": 560773990,
+          "weekly_remains_time": 558914126,
           "current_interval_status": 1,
           "current_interval_remaining_percent": 78,
           "current_weekly_status": 1,
@@ -106,7 +106,7 @@
     "provider": "amd",
     "model": "DeepSeek-V4-Flash",
     "today": {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "in": 0,
       "out": 0,
       "total": 0,
@@ -120,5 +120,5 @@
     "note": "额度为估算（AMD 后台无公开查询 API），已用% 按 $/天折算，请以后台实际显示为准",
     "raw": {}
   },
-  "synced_at": "2026-11-30 23:44:14"
+  "synced_at": "2026-12-01 00:15:14"
 }
