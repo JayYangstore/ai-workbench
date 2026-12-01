@@ -1,20 +1,20 @@
 {
-  "queried_at": "2026-12-01 16:15:32",
+  "queried_at": "2026-12-01 16:46:32",
   "deepseek": {
     "ok": true,
     "currency": "CNY",
-    "total_balance": 54.08,
+    "total_balance": 54.06,
     "granted_balance": 0.0,
-    "topped_up_balance": 54.08,
+    "topped_up_balance": 54.06,
     "is_available": true,
     "raw": {
       "is_available": true,
       "balance_infos": [
         {
           "currency": "CNY",
-          "total_balance": "54.08",
+          "total_balance": "54.06",
           "granted_balance": "0.00",
-          "topped_up_balance": "54.08"
+          "topped_up_balance": "54.06"
         }
       ]
     }
@@ -39,7 +39,7 @@
         {
           "start_time": 1796102145036,
           "end_time": 1796120145036,
-          "remains_time": 7212524,
+          "remains_time": 5351648,
           "current_interval_total_count": 0,
           "current_interval_usage_count": 0,
           "model_name": "general",
@@ -47,7 +47,7 @@
           "current_weekly_usage_count": 0,
           "weekly_start_time": 1796009428550,
           "weekly_end_time": 1796614228550,
-          "weekly_remains_time": 501296038,
+          "weekly_remains_time": 499435162,
           "current_interval_status": 2,
           "current_interval_remaining_percent": 0,
           "current_weekly_status": 1,
@@ -107,26 +107,26 @@
     "model": "DeepSeek-V4-Flash",
     "today": {
       "date": "2026-12-01",
-      "in": 4017160,
-      "out": 9567,
-      "total": 4026727,
-      "calls": 13,
+      "in": 5389998,
+      "out": 16288,
+      "total": 5406286,
+      "calls": 17,
       "models": [
         "DeepSeek-V4-Flash",
         "DeepSeek-V4.1-Flash"
       ]
     },
     "daily_quota_usd": 1.0,
-    "cost_usd_est": 0.5651,
-    "used_pct": 56.5081,
-    "remaining_pct": 43.4919,
+    "cost_usd_est": 0.7592,
+    "used_pct": 75.916,
+    "remaining_pct": 24.084,
     "note": "额度为估算（AMD 后台无公开查询 API），已用% 按 $/天折算，请以后台实际显示为准",
     "raw": {
       "2026-12-01": {
-        "in": 4017160,
-        "out": 9567,
-        "total": 4026727,
-        "calls": 13,
+        "in": 5389998,
+        "out": 16288,
+        "total": 5406286,
+        "calls": 17,
         "models": [
           "DeepSeek-V4-Flash",
           "DeepSeek-V4.1-Flash"
@@ -134,5 +134,5 @@
       }
     }
   },
-  "synced_at": "2026-12-01 16:15:32"
+  "synced_at": "2026-12-01 16:46:33"
 }
