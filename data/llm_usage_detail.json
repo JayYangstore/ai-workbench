@@ -1,5 +1,5 @@
 {
-  "queried_at": "2026-12-01 14:11:32",
+  "queried_at": "2026-12-01 14:42:36",
   "deepseek": {
     "ok": true,
     "currency": "CNY",
@@ -24,9 +24,9 @@
     "models": [
       {
         "model_name": "general",
-        "interval_remaining_pct": 20,
-        "weekly_remaining_pct": 59,
-        "interval_status": 1,
+        "interval_remaining_pct": 0,
+        "weekly_remaining_pct": 57,
+        "interval_status": 2,
         "weekly_status": 1,
         "interval_start_time": 1796102145,
         "interval_end_time": 1796120145,
@@ -39,7 +39,7 @@
         {
           "start_time": 1796102145036,
           "end_time": 1796120145036,
-          "remains_time": 14652539,
+          "remains_time": 12788740,
           "current_interval_total_count": 0,
           "current_interval_usage_count": 0,
           "model_name": "general",
@@ -47,11 +47,11 @@
           "current_weekly_usage_count": 0,
           "weekly_start_time": 1796009428550,
           "weekly_end_time": 1796614228550,
-          "weekly_remains_time": 508736053,
-          "current_interval_status": 1,
-          "current_interval_remaining_percent": 20,
+          "weekly_remains_time": 506872254,
+          "current_interval_status": 2,
+          "current_interval_remaining_percent": 0,
           "current_weekly_status": 1,
-          "current_weekly_remaining_percent": 59
+          "current_weekly_remaining_percent": 57
         }
       ],
       "base_resp": {
@@ -63,8 +63,8 @@
   "zai": {
     "ok": true,
     "level": "lite",
-    "hour5_used_pct": 1.0,
-    "weekly_used_pct": 91.0,
+    "hour5_used_pct": 7.0,
+    "weekly_used_pct": 92.0,
     "hour5_reset_at": 1796121737,
     "weekly_reset_at": 1796294681,
     "mcp_current": null,
@@ -80,9 +80,9 @@
             "unit": 3,
             "number": 5,
             "usage": 2000,
-            "currentValue": 19,
-            "remaining": 1980,
-            "percentage": 1,
+            "currentValue": 154,
+            "remaining": 1845,
+            "percentage": 7,
             "nextResetTime": 1796121737759
           },
           {
@@ -90,9 +90,9 @@
             "unit": 6,
             "number": 1,
             "usage": 10000,
-            "currentValue": 9152,
-            "remaining": 847,
-            "percentage": 91,
+            "currentValue": 9286,
+            "remaining": 713,
+            "percentage": 92,
             "nextResetTime": 1796294681972
           }
         ],
@@ -120,5 +120,5 @@
     "note": "额度为估算（AMD 后台无公开查询 API），已用% 按 $/天折算，请以后台实际显示为准",
     "raw": {}
   },
-  "synced_at": "2026-12-01 14:11:32"
+  "synced_at": "2026-12-01 14:42:36"
 }
