@@ -1,20 +1,20 @@
 {
-  "queried_at": "2026-12-01 21:56:18",
+  "queried_at": "2026-12-01 22:27:19",
   "deepseek": {
     "ok": true,
     "currency": "CNY",
-    "total_balance": 53.64,
+    "total_balance": 53.61,
     "granted_balance": 0.0,
-    "topped_up_balance": 53.64,
+    "topped_up_balance": 53.61,
     "is_available": true,
     "raw": {
       "is_available": true,
       "balance_infos": [
         {
           "currency": "CNY",
-          "total_balance": "53.64",
+          "total_balance": "53.61",
           "granted_balance": "0.00",
-          "topped_up_balance": "53.64"
+          "topped_up_balance": "53.61"
         }
       ]
     }
@@ -39,7 +39,7 @@
         {
           "start_time": 1796122039182,
           "end_time": 1796140039182,
-          "remains_time": 6659952,
+          "remains_time": 4799750,
           "current_interval_total_count": 0,
           "current_interval_usage_count": 0,
           "model_name": "general",
@@ -47,7 +47,7 @@
           "current_weekly_usage_count": 0,
           "weekly_start_time": 1796009428550,
           "weekly_end_time": 1796614228550,
-          "weekly_remains_time": 480849320,
+          "weekly_remains_time": 478989118,
           "current_interval_status": 1,
           "current_interval_remaining_percent": 85,
           "current_weekly_status": 1,
@@ -133,5 +133,5 @@
       }
     }
   },
-  "synced_at": "2026-12-01 21:56:19"
+  "synced_at": "2026-12-01 22:27:19"
 }
