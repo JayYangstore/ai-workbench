@@ -1,5 +1,5 @@
 {
-  "queried_at": "2026-12-01 17:17:32",
+  "queried_at": "2026-12-01 17:48:21",
   "deepseek": {
     "ok": true,
     "currency": "CNY",
@@ -39,7 +39,7 @@
         {
           "start_time": 1796102145036,
           "end_time": 1796120145036,
-          "remains_time": 3492616,
+          "remains_time": 1643226,
           "current_interval_total_count": 0,
           "current_interval_usage_count": 0,
           "model_name": "general",
@@ -47,7 +47,7 @@
           "current_weekly_usage_count": 0,
           "weekly_start_time": 1796009428550,
           "weekly_end_time": 1796614228550,
-          "weekly_remains_time": 497576130,
+          "weekly_remains_time": 495726740,
           "current_interval_status": 2,
           "current_interval_remaining_percent": 0,
           "current_weekly_status": 1,
@@ -134,5 +134,5 @@
       }
     }
   },
-  "synced_at": "2026-12-01 17:17:32"
+  "synced_at": "2026-12-01 17:48:22"
 }
