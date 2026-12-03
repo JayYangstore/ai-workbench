@@ -1,5 +1,5 @@
 {
-  "queried_at": "2026-12-04 00:58:21",
+  "queried_at": "2026-12-04 04:59:21",
   "deepseek": {
     "ok": true,
     "currency": "CNY",
@@ -28,26 +28,26 @@
         "weekly_remaining_pct": 100,
         "interval_status": 1,
         "weekly_status": 1,
-        "interval_start_time": 1796317102,
-        "interval_end_time": 1796335102,
-        "weekly_start_time": 1796317102,
-        "weekly_end_time": 1796921902
+        "interval_start_time": 1796331562,
+        "interval_end_time": 1796349562,
+        "weekly_start_time": 1796331562,
+        "weekly_end_time": 1796936362
       }
     ],
     "raw": {
       "model_remains": [
         {
-          "start_time": 1796317102115,
-          "end_time": 1796335102115,
-          "remains_time": 17999994,
+          "start_time": 1796331562165,
+          "end_time": 1796349562165,
+          "remains_time": 17999990,
           "current_interval_total_count": 0,
           "current_interval_usage_count": 0,
           "model_name": "general",
           "current_weekly_total_count": 0,
           "current_weekly_usage_count": 0,
-          "weekly_start_time": 1796317102115,
-          "weekly_end_time": 1796921902115,
-          "weekly_remains_time": 604799994,
+          "weekly_start_time": 1796331562165,
+          "weekly_end_time": 1796936362165,
+          "weekly_remains_time": 604799990,
           "current_interval_status": 1,
           "current_interval_remaining_percent": 100,
           "current_weekly_status": 1,
@@ -63,9 +63,9 @@
   "zai": {
     "ok": true,
     "level": "lite",
-    "hour5_used_pct": 16.0,
+    "hour5_used_pct": 0.0,
     "weekly_used_pct": 72.0,
-    "hour5_reset_at": 1796328024,
+    "hour5_reset_at": null,
     "weekly_reset_at": 1796793094,
     "mcp_current": null,
     "mcp_remaining": null,
@@ -80,10 +80,9 @@
             "unit": 3,
             "number": 5,
             "usage": 2000,
-            "currentValue": 332,
-            "remaining": 1667,
-            "percentage": 16,
-            "nextResetTime": 1796328024137
+            "currentValue": 0,
+            "remaining": 2000,
+            "percentage": 0
           },
           {
             "type": "CREDIT_LIMIT",
@@ -130,5 +129,5 @@
       }
     }
   },
-  "synced_at": "2026-12-04 00:58:22"
+  "synced_at": "2026-12-04 04:59:22"
 }
