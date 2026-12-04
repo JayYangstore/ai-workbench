@@ -1,5 +1,5 @@
 {
-  "queried_at": "2026-12-05 05:05:06",
+  "queried_at": "2026-12-05 06:40:43",
   "deepseek": {
     "ok": true,
     "currency": "CNY",
@@ -24,12 +24,12 @@
     "models": [
       {
         "model_name": "general",
-        "interval_remaining_pct": 100,
-        "weekly_remaining_pct": 71,
+        "interval_remaining_pct": 89,
+        "weekly_remaining_pct": 70,
         "interval_status": 1,
         "weekly_status": 1,
-        "interval_start_time": 1796418306,
-        "interval_end_time": 1796436306,
+        "interval_start_time": 1796421626,
+        "interval_end_time": 1796439626,
         "weekly_start_time": 1796335231,
         "weekly_end_time": 1796940031
       }
@@ -37,9 +37,9 @@
     "raw": {
       "model_remains": [
         {
-          "start_time": 1796418306607,
-          "end_time": 1796436306607,
-          "remains_time": 17999993,
+          "start_time": 1796421626190,
+          "end_time": 1796439626190,
+          "remains_time": 15582574,
           "current_interval_total_count": 0,
           "current_interval_usage_count": 0,
           "model_name": "general",
@@ -47,11 +47,11 @@
           "current_weekly_usage_count": 0,
           "weekly_start_time": 1796335231279,
           "weekly_end_time": 1796940031279,
-          "weekly_remains_time": 521724665,
+          "weekly_remains_time": 515987663,
           "current_interval_status": 1,
-          "current_interval_remaining_percent": 100,
+          "current_interval_remaining_percent": 89,
           "current_weekly_status": 1,
-          "current_weekly_remaining_percent": 71
+          "current_weekly_remaining_percent": 70
         }
       ],
       "base_resp": {
@@ -129,5 +129,5 @@
       }
     }
   },
-  "synced_at": "2026-12-05 05:05:06"
+  "synced_at": "2026-12-05 06:40:43"
 }
