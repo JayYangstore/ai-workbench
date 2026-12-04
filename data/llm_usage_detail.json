@@ -1,5 +1,5 @@
 {
-  "queried_at": "2026-12-04 17:02:18",
+  "queried_at": "2026-12-04 21:03:06",
   "deepseek": {
     "ok": true,
     "currency": "CNY",
@@ -24,9 +24,9 @@
     "models": [
       {
         "model_name": "general",
-        "interval_remaining_pct": 81,
-        "weekly_remaining_pct": 85,
-        "interval_status": 1,
+        "interval_remaining_pct": 0,
+        "weekly_remaining_pct": 76,
+        "interval_status": 2,
         "weekly_status": 1,
         "interval_start_time": 1796373825,
         "interval_end_time": 1796391825,
@@ -39,7 +39,7 @@
         {
           "start_time": 1796373825144,
           "end_time": 1796391825144,
-          "remains_time": 16886704,
+          "remains_time": 2438800,
           "current_interval_total_count": 0,
           "current_interval_usage_count": 0,
           "model_name": "general",
@@ -47,11 +47,11 @@
           "current_weekly_usage_count": 0,
           "weekly_start_time": 1796335231279,
           "weekly_end_time": 1796940031279,
-          "weekly_remains_time": 565092839,
-          "current_interval_status": 1,
-          "current_interval_remaining_percent": 81,
+          "weekly_remains_time": 550644935,
+          "current_interval_status": 2,
+          "current_interval_remaining_percent": 0,
           "current_weekly_status": 1,
-          "current_weekly_remaining_percent": 85
+          "current_weekly_remaining_percent": 76
         }
       ],
       "base_resp": {
@@ -63,9 +63,9 @@
   "zai": {
     "ok": true,
     "level": "lite",
-    "hour5_used_pct": 0.0,
-    "weekly_used_pct": 91.0,
-    "hour5_reset_at": null,
+    "hour5_used_pct": 4.0,
+    "weekly_used_pct": 92.0,
+    "hour5_reset_at": 1796398181,
     "weekly_reset_at": 1796793094,
     "mcp_current": null,
     "mcp_remaining": null,
@@ -80,18 +80,19 @@
             "unit": 3,
             "number": 5,
             "usage": 2000,
-            "currentValue": 0,
-            "remaining": 2000,
-            "percentage": 0
+            "currentValue": 82,
+            "remaining": 1917,
+            "percentage": 4,
+            "nextResetTime": 1796398181162
           },
           {
             "type": "CREDIT_LIMIT",
             "unit": 6,
             "number": 1,
             "usage": 10000,
-            "currentValue": 9136,
-            "remaining": 863,
-            "percentage": 91,
+            "currentValue": 9218,
+            "remaining": 781,
+            "percentage": 92,
             "nextResetTime": 1796793094983
           }
         ],
@@ -129,5 +130,5 @@
       }
     }
   },
-  "synced_at": "2026-12-04 17:02:18"
+  "synced_at": "2026-12-04 21:03:06"
 }
