@@ -1,5 +1,5 @@
 {
-  "queried_at": "2026-12-05 18:35:42",
+  "queried_at": "2026-12-05 21:09:02",
   "deepseek": {
     "ok": true,
     "currency": "CNY",
@@ -24,8 +24,8 @@
     "models": [
       {
         "model_name": "general",
-        "interval_remaining_pct": 39,
-        "weekly_remaining_pct": 61,
+        "interval_remaining_pct": 23,
+        "weekly_remaining_pct": 60,
         "interval_status": 1,
         "weekly_status": 1,
         "interval_start_time": 1796458401,
@@ -39,7 +39,7 @@
         {
           "start_time": 1796458401167,
           "end_time": 1796476401167,
-          "remains_time": 9457894,
+          "remains_time": 258623,
           "current_interval_total_count": 0,
           "current_interval_usage_count": 0,
           "model_name": "general",
@@ -47,11 +47,11 @@
           "current_weekly_usage_count": 0,
           "weekly_start_time": 1796335231279,
           "weekly_end_time": 1796940031279,
-          "weekly_remains_time": 473088006,
+          "weekly_remains_time": 463888735,
           "current_interval_status": 1,
-          "current_interval_remaining_percent": 39,
+          "current_interval_remaining_percent": 23,
           "current_weekly_status": 1,
-          "current_weekly_remaining_percent": 61
+          "current_weekly_remaining_percent": 60
         }
       ],
       "base_resp": {
@@ -80,8 +80,8 @@
             "unit": 3,
             "number": 5,
             "usage": 2000,
-            "currentValue": 23,
-            "remaining": 1976,
+            "currentValue": 25,
+            "remaining": 1974,
             "percentage": 1,
             "nextResetTime": 1796484693634
           },
@@ -90,8 +90,8 @@
             "unit": 6,
             "number": 1,
             "usage": 10000,
-            "currentValue": 9257,
-            "remaining": 742,
+            "currentValue": 9259,
+            "remaining": 740,
             "percentage": 92,
             "nextResetTime": 1796793094983
           }
@@ -120,5 +120,5 @@
     "note": "额度为估算（AMD 后台无公开查询 API），已用% 按 $/天折算，请以后台实际显示为准",
     "raw": {}
   },
-  "synced_at": "2026-12-05 18:35:43"
+  "synced_at": "2026-12-05 21:09:02"
 }
