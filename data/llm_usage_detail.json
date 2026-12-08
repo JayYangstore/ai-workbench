@@ -1,5 +1,5 @@
 {
-  "queried_at": "2026-12-08 06:40:22",
+  "queried_at": "2026-12-08 09:24:01",
   "deepseek": {
     "ok": true,
     "currency": "CNY",
@@ -28,8 +28,8 @@
         "weekly_remaining_pct": 0,
         "interval_status": 1,
         "weekly_status": 2,
-        "interval_start_time": 1796683222,
-        "interval_end_time": 1796701222,
+        "interval_start_time": 1796693041,
+        "interval_end_time": 1796711041,
         "weekly_start_time": 1796547605,
         "weekly_end_time": 1797152405
       }
@@ -37,9 +37,9 @@
     "raw": {
       "model_remains": [
         {
-          "start_time": 1796683222583,
-          "end_time": 1796701222583,
-          "remains_time": 17999995,
+          "start_time": 1796693041416,
+          "end_time": 1796711041416,
+          "remains_time": 17999992,
           "current_interval_total_count": 0,
           "current_interval_usage_count": 0,
           "model_name": "general",
@@ -47,7 +47,7 @@
           "current_weekly_usage_count": 0,
           "weekly_start_time": 1796547605037,
           "weekly_end_time": 1797152405037,
-          "weekly_remains_time": 469182449,
+          "weekly_remains_time": 459363613,
           "current_interval_status": 1,
           "current_interval_remaining_percent": 100,
           "current_weekly_status": 2,
@@ -80,8 +80,8 @@
             "unit": 3,
             "number": 5,
             "usage": 2000,
-            "currentValue": 34,
-            "remaining": 1965,
+            "currentValue": 39,
+            "remaining": 1960,
             "percentage": 1,
             "nextResetTime": 1796698833216
           },
@@ -90,8 +90,8 @@
             "unit": 6,
             "number": 1,
             "usage": 10000,
-            "currentValue": 2120,
-            "remaining": 7879,
+            "currentValue": 2124,
+            "remaining": 7875,
             "percentage": 21,
             "nextResetTime": 1797221192998
           }
@@ -130,5 +130,5 @@
       }
     }
   },
-  "synced_at": "2026-12-08 06:40:22"
+  "synced_at": "2026-12-08 09:24:01"
 }
