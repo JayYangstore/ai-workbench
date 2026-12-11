@@ -1,5 +1,5 @@
 {
-  "queried_at": "2026-12-11 17:42:55",
+  "queried_at": "2026-12-11 21:43:32",
   "deepseek": {
     "ok": true,
     "currency": "CNY",
@@ -24,12 +24,12 @@
     "models": [
       {
         "model_name": "general",
-        "interval_remaining_pct": 75,
-        "weekly_remaining_pct": 97,
+        "interval_remaining_pct": 96,
+        "weekly_remaining_pct": 96,
         "interval_status": 1,
         "weekly_status": 1,
-        "interval_start_time": 1796965609,
-        "interval_end_time": 1796983609,
+        "interval_start_time": 1796993840,
+        "interval_end_time": 1797011840,
         "weekly_start_time": 1796965609,
         "weekly_end_time": 1797570409
       }
@@ -37,9 +37,9 @@
     "raw": {
       "model_remains": [
         {
-          "start_time": 1796965609214,
-          "end_time": 1796983609214,
-          "remains_time": 1433416,
+          "start_time": 1796993840368,
+          "end_time": 1797011840368,
+          "remains_time": 15227110,
           "current_interval_total_count": 0,
           "current_interval_usage_count": 0,
           "model_name": "general",
@@ -47,11 +47,11 @@
           "current_weekly_usage_count": 0,
           "weekly_start_time": 1796965609214,
           "weekly_end_time": 1797570409214,
-          "weekly_remains_time": 588233416,
+          "weekly_remains_time": 573795956,
           "current_interval_status": 1,
-          "current_interval_remaining_percent": 75,
+          "current_interval_remaining_percent": 96,
           "current_weekly_status": 1,
-          "current_weekly_remaining_percent": 97
+          "current_weekly_remaining_percent": 96
         }
       ],
       "base_resp": {
@@ -63,9 +63,9 @@
   "zai": {
     "ok": true,
     "level": "lite",
-    "hour5_used_pct": 58.0,
+    "hour5_used_pct": 1.0,
     "weekly_used_pct": 46.0,
-    "hour5_reset_at": 1796983310,
+    "hour5_reset_at": 1797011942,
     "weekly_reset_at": 1797221192,
     "mcp_current": null,
     "mcp_remaining": null,
@@ -80,18 +80,18 @@
             "unit": 3,
             "number": 5,
             "usage": 2000,
-            "currentValue": 1178,
-            "remaining": 821,
-            "percentage": 58,
-            "nextResetTime": 1796983310622
+            "currentValue": 15,
+            "remaining": 1984,
+            "percentage": 1,
+            "nextResetTime": 1797011942953
           },
           {
             "type": "CREDIT_LIMIT",
             "unit": 6,
             "number": 1,
             "usage": 10000,
-            "currentValue": 4631,
-            "remaining": 5368,
+            "currentValue": 4646,
+            "remaining": 5353,
             "percentage": 46,
             "nextResetTime": 1797221192998
           }
@@ -120,5 +120,5 @@
     "note": "额度为估算（AMD 后台无公开查询 API），已用% 按 $/天折算，请以后台实际显示为准",
     "raw": {}
   },
-  "synced_at": "2026-12-11 17:42:57"
+  "synced_at": "2026-12-11 21:43:33"
 }
