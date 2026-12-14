@@ -1,38 +1,38 @@
 {
   "hero": {
-    "value": "49%",
-    "label": "LLM 套餐 max 已用 49%",
-    "color": "pos"
+    "value": "100%",
+    "label": "LLM 套餐 max 已用 100%",
+    "color": "danger"
   },
   "progress": {
-    "pct": 49.0,
-    "text": "DS ¥36.47 · MM周26% · 智谱5h1%/周49%"
+    "pct": 100,
+    "text": "DS ¥34.57 · MM周66% · 智谱5h2%/周60%"
   },
   "kpis": [
     {
       "k": "DeepSeek 余额",
-      "v": "¥36.47",
+      "v": "¥34.57",
       "color": "warn"
     },
     {
       "k": "MiniMax 周窗",
-      "v": "26%",
+      "v": "66%",
       "color": "pos"
     },
     {
       "k": "智谱 5h",
-      "v": "1%",
+      "v": "2%",
       "color": "pos"
     },
     {
       "k": "智谱 周窗",
-      "v": "49%",
+      "v": "60%",
       "color": "pos"
     },
     {
       "k": "AMD 日额度",
-      "v": "0.0%",
-      "color": "pos"
+      "v": "565.2%",
+      "color": "danger"
     },
     {
       "k": "video 5h",
@@ -41,7 +41,7 @@
     },
     {
       "k": "数据时间",
-      "v": "2026-12-14 06:40:22",
+      "v": "2026-12-15 06:40:51",
       "color": "neutral"
     }
   ]
