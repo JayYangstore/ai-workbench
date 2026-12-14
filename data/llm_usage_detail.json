@@ -1,20 +1,20 @@
 {
-  "queried_at": "2026-12-14 22:01:01",
+  "queried_at": "2026-12-15 02:02:08",
   "deepseek": {
     "ok": true,
     "currency": "CNY",
-    "total_balance": 34.99,
+    "total_balance": 34.57,
     "granted_balance": 0.0,
-    "topped_up_balance": 34.99,
+    "topped_up_balance": 34.57,
     "is_available": true,
     "raw": {
       "is_available": true,
       "balance_infos": [
         {
           "currency": "CNY",
-          "total_balance": "34.99",
+          "total_balance": "34.57",
           "granted_balance": "0.00",
-          "topped_up_balance": "34.99"
+          "topped_up_balance": "34.57"
         }
       ]
     }
@@ -24,9 +24,9 @@
     "models": [
       {
         "model_name": "general",
-        "interval_remaining_pct": 96,
-        "weekly_remaining_pct": 53,
-        "interval_status": 1,
+        "interval_remaining_pct": 0,
+        "weekly_remaining_pct": 44,
+        "interval_status": 2,
         "weekly_status": 1,
         "interval_start_time": 1797256643,
         "interval_end_time": 1797274643,
@@ -39,7 +39,7 @@
         {
           "start_time": 1797256643824,
           "end_time": 1797274643824,
-          "remains_time": 17782384,
+          "remains_time": 3315077,
           "current_interval_total_count": 0,
           "current_interval_usage_count": 0,
           "model_name": "general",
@@ -47,11 +47,11 @@
           "current_weekly_usage_count": 0,
           "weekly_start_time": 1796965609214,
           "weekly_end_time": 1797570409214,
-          "weekly_remains_time": 313547774,
-          "current_interval_status": 1,
-          "current_interval_remaining_percent": 96,
+          "weekly_remains_time": 299080467,
+          "current_interval_status": 2,
+          "current_interval_remaining_percent": 0,
           "current_weekly_status": 1,
-          "current_weekly_remaining_percent": 53
+          "current_weekly_remaining_percent": 44
         }
       ],
       "base_resp": {
@@ -63,9 +63,9 @@
   "zai": {
     "ok": true,
     "level": "lite",
-    "hour5_used_pct": 97.0,
-    "weekly_used_pct": 39.0,
-    "hour5_reset_at": 1797258722,
+    "hour5_used_pct": 100.0,
+    "weekly_used_pct": 60.0,
+    "hour5_reset_at": 1797278466,
     "weekly_reset_at": 1797825992,
     "mcp_current": null,
     "mcp_remaining": null,
@@ -80,19 +80,19 @@
             "unit": 3,
             "number": 5,
             "usage": 2000,
-            "currentValue": 1948,
-            "remaining": 51,
-            "percentage": 97,
-            "nextResetTime": 1797258722549
+            "currentValue": 2000,
+            "remaining": 0,
+            "percentage": 100,
+            "nextResetTime": 1797278466626
           },
           {
             "type": "CREDIT_LIMIT",
             "unit": 6,
             "number": 1,
             "usage": 10000,
-            "currentValue": 3953,
-            "remaining": 6046,
-            "percentage": 39,
+            "currentValue": 6004,
+            "remaining": 3995,
+            "percentage": 60,
             "nextResetTime": 1797825992983
           }
         ],
@@ -106,31 +106,31 @@
     "provider": "amd",
     "model": "DeepSeek-V4-Flash",
     "today": {
-      "date": "2026-12-14",
-      "in": 14995092,
-      "out": 65274,
-      "total": 15060366,
-      "calls": 98,
+      "date": "2026-12-15",
+      "in": 16087307,
+      "out": 68896,
+      "total": 16156203,
+      "calls": 102,
       "models": [
         "DeepSeek-V4.1-Flash"
       ]
     },
     "daily_quota_usd": 1.0,
-    "cost_usd_est": 2.1176,
-    "used_pct": 211.759,
+    "cost_usd_est": 2.2715,
+    "used_pct": 227.1514,
     "remaining_pct": 0.0,
     "note": "额度为估算（AMD 后台无公开查询 API），已用% 按 $/天折算，请以后台实际显示为准",
     "raw": {
-      "2026-12-14": {
-        "in": 14995092,
-        "out": 65274,
-        "total": 15060366,
-        "calls": 98,
+      "2026-12-15": {
+        "in": 16087307,
+        "out": 68896,
+        "total": 16156203,
+        "calls": 102,
         "models": [
           "DeepSeek-V4.1-Flash"
         ]
       }
     }
   },
-  "synced_at": "2026-12-14 22:01:01"
+  "synced_at": "2026-12-15 02:02:09"
 }
