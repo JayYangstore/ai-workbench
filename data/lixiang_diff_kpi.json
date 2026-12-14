@@ -1,17 +1,17 @@
 {
   "hero": {
-    "value": "9",
+    "value": "38",
     "label": "12月待催立项"
   },
   "progress": {
-    "text": "生成于 2026-12-14 01:00",
+    "text": "生成于 2026-12-15 01:01",
     "percent": null,
     "color": ""
   },
   "kpis": [
     {
       "k": "待催立项",
-      "v": "9",
+      "v": "38",
       "unit": "个",
       "color": "danger"
     },
@@ -23,11 +23,11 @@
     },
     {
       "k": "最紧急",
-      "v": "023",
+      "v": "045",
       "unit": "",
       "color": "warn"
     }
   ],
-  "updated_at": "2026-12-14 01:00",
+  "updated_at": "2026-12-15 01:01",
   "data_source": "tencent"
 }
