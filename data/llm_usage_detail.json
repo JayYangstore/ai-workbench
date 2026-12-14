@@ -1,20 +1,20 @@
 {
-  "queried_at": "2026-12-14 06:40:34",
+  "queried_at": "2026-12-14 18:00:07",
   "deepseek": {
     "ok": true,
     "currency": "CNY",
-    "total_balance": 36.47,
+    "total_balance": 34.99,
     "granted_balance": 0.0,
-    "topped_up_balance": 36.47,
+    "topped_up_balance": 34.99,
     "is_available": true,
     "raw": {
       "is_available": true,
       "balance_infos": [
         {
           "currency": "CNY",
-          "total_balance": "36.47",
+          "total_balance": "34.99",
           "granted_balance": "0.00",
-          "topped_up_balance": "36.47"
+          "topped_up_balance": "34.99"
         }
       ]
     }
@@ -24,12 +24,12 @@
     "models": [
       {
         "model_name": "general",
-        "interval_remaining_pct": 100,
-        "weekly_remaining_pct": 74,
-        "interval_status": 1,
+        "interval_remaining_pct": 0,
+        "weekly_remaining_pct": 54,
+        "interval_status": 2,
         "weekly_status": 1,
-        "interval_start_time": 1797201634,
-        "interval_end_time": 1797219634,
+        "interval_start_time": 1797235582,
+        "interval_end_time": 1797253582,
         "weekly_start_time": 1796965609,
         "weekly_end_time": 1797570409
       }
@@ -37,9 +37,9 @@
     "raw": {
       "model_remains": [
         {
-          "start_time": 1797201634806,
-          "end_time": 1797219634806,
-          "remains_time": 17999993,
+          "start_time": 1797235582548,
+          "end_time": 1797253582548,
+          "remains_time": 11175289,
           "current_interval_total_count": 0,
           "current_interval_usage_count": 0,
           "model_name": "general",
@@ -47,11 +47,11 @@
           "current_weekly_usage_count": 0,
           "weekly_start_time": 1796965609214,
           "weekly_end_time": 1797570409214,
-          "weekly_remains_time": 368774401,
-          "current_interval_status": 1,
-          "current_interval_remaining_percent": 100,
+          "weekly_remains_time": 328001955,
+          "current_interval_status": 2,
+          "current_interval_remaining_percent": 0,
           "current_weekly_status": 1,
-          "current_weekly_remaining_percent": 74
+          "current_weekly_remaining_percent": 54
         }
       ],
       "base_resp": {
@@ -63,10 +63,10 @@
   "zai": {
     "ok": true,
     "level": "lite",
-    "hour5_used_pct": 1.0,
-    "weekly_used_pct": 49.0,
-    "hour5_reset_at": 1797217219,
-    "weekly_reset_at": 1797221192,
+    "hour5_used_pct": 5.0,
+    "weekly_used_pct": 21.0,
+    "hour5_reset_at": 1797258722,
+    "weekly_reset_at": 1797825992,
     "mcp_current": null,
     "mcp_remaining": null,
     "mcp_usage": null,
@@ -80,20 +80,20 @@
             "unit": 3,
             "number": 5,
             "usage": 2000,
-            "currentValue": 8,
-            "remaining": 1991,
-            "percentage": 1,
-            "nextResetTime": 1797217219657
+            "currentValue": 107,
+            "remaining": 1892,
+            "percentage": 5,
+            "nextResetTime": 1797258722549
           },
           {
             "type": "CREDIT_LIMIT",
             "unit": 6,
             "number": 1,
             "usage": 10000,
-            "currentValue": 4973,
-            "remaining": 5026,
-            "percentage": 49,
-            "nextResetTime": 1797221192998
+            "currentValue": 2111,
+            "remaining": 7888,
+            "percentage": 21,
+            "nextResetTime": 1797825992983
           }
         ],
         "level": "lite"
@@ -107,18 +107,30 @@
     "model": "DeepSeek-V4-Flash",
     "today": {
       "date": "2026-12-14",
-      "in": 0,
-      "out": 0,
-      "total": 0,
-      "calls": 0,
-      "models": []
+      "in": 14995092,
+      "out": 65274,
+      "total": 15060366,
+      "calls": 98,
+      "models": [
+        "DeepSeek-V4.1-Flash"
+      ]
     },
     "daily_quota_usd": 1.0,
-    "cost_usd_est": 0.0,
-    "used_pct": 0.0,
-    "remaining_pct": 100.0,
+    "cost_usd_est": 2.1176,
+    "used_pct": 211.759,
+    "remaining_pct": 0.0,
     "note": "额度为估算（AMD 后台无公开查询 API），已用% 按 $/天折算，请以后台实际显示为准",
-    "raw": {}
+    "raw": {
+      "2026-12-14": {
+        "in": 14995092,
+        "out": 65274,
+        "total": 15060366,
+        "calls": 98,
+        "models": [
+          "DeepSeek-V4.1-Flash"
+        ]
+      }
+    }
   },
-  "synced_at": "2026-12-14 06:40:35"
+  "synced_at": "2026-12-14 18:00:07"
 }
