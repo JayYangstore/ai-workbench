@@ -1,5 +1,5 @@
 {
-  "queried_at": "2026-12-19 18:51:41",
+  "queried_at": "2026-12-19 22:52:44",
   "deepseek": {
     "ok": true,
     "currency": "CNY",
@@ -28,8 +28,8 @@
         "weekly_remaining_pct": 0,
         "interval_status": 1,
         "weekly_status": 2,
-        "interval_start_time": 1797677501,
-        "interval_end_time": 1797695501,
+        "interval_start_time": 1797691965,
+        "interval_end_time": 1797709965,
         "weekly_start_time": 1797487030,
         "weekly_end_time": 1798091830
       }
@@ -37,9 +37,9 @@
     "raw": {
       "model_remains": [
         {
-          "start_time": 1797677501704,
-          "end_time": 1797695501704,
-          "remains_time": 17999998,
+          "start_time": 1797691965094,
+          "end_time": 1797709965094,
+          "remains_time": 17999995,
           "current_interval_total_count": 0,
           "current_interval_usage_count": 0,
           "model_name": "general",
@@ -47,7 +47,7 @@
           "current_weekly_usage_count": 0,
           "weekly_start_time": 1797487030102,
           "weekly_end_time": 1798091830102,
-          "weekly_remains_time": 414328396,
+          "weekly_remains_time": 399865003,
           "current_interval_status": 1,
           "current_interval_remaining_percent": 100,
           "current_weekly_status": 2,
@@ -63,9 +63,9 @@
   "zai": {
     "ok": true,
     "level": "lite",
-    "hour5_used_pct": 5.0,
+    "hour5_used_pct": 0.0,
     "weekly_used_pct": 48.0,
-    "hour5_reset_at": 1797687249,
+    "hour5_reset_at": null,
     "weekly_reset_at": 1798002198,
     "mcp_current": null,
     "mcp_remaining": null,
@@ -80,10 +80,9 @@
             "unit": 3,
             "number": 5,
             "usage": 2000,
-            "currentValue": 116,
-            "remaining": 1883,
-            "percentage": 5,
-            "nextResetTime": 1797687249196
+            "currentValue": 0,
+            "remaining": 2000,
+            "percentage": 0
           },
           {
             "type": "CREDIT_LIMIT",
@@ -120,5 +119,5 @@
     "note": "额度为估算（AMD 后台无公开查询 API），已用% 按 $/天折算，请以后台实际显示为准",
     "raw": {}
   },
-  "synced_at": "2026-12-19 18:51:42"
+  "synced_at": "2026-12-19 22:52:45"
 }
