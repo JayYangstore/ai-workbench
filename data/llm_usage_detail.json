@@ -1,5 +1,5 @@
 {
-  "queried_at": "2026-12-21 06:41:02",
+  "queried_at": "2026-12-21 06:59:29",
   "deepseek": {
     "ok": true,
     "currency": "CNY",
@@ -28,8 +28,8 @@
         "weekly_remaining_pct": 0,
         "interval_status": 1,
         "weekly_status": 2,
-        "interval_start_time": 1797806463,
-        "interval_end_time": 1797824463,
+        "interval_start_time": 1797807569,
+        "interval_end_time": 1797825569,
         "weekly_start_time": 1797487030,
         "weekly_end_time": 1798091830
       }
@@ -37,9 +37,9 @@
     "raw": {
       "model_remains": [
         {
-          "start_time": 1797806463145,
-          "end_time": 1797824463145,
-          "remains_time": 17999993,
+          "start_time": 1797807569523,
+          "end_time": 1797825569523,
+          "remains_time": 17999994,
           "current_interval_total_count": 0,
           "current_interval_usage_count": 0,
           "model_name": "general",
@@ -47,7 +47,7 @@
           "current_weekly_usage_count": 0,
           "weekly_start_time": 1797487030102,
           "weekly_end_time": 1798091830102,
-          "weekly_remains_time": 285366950,
+          "weekly_remains_time": 284260573,
           "current_interval_status": 1,
           "current_interval_remaining_percent": 100,
           "current_weekly_status": 2,
@@ -80,8 +80,8 @@
             "unit": 3,
             "number": 5,
             "usage": 2000,
-            "currentValue": 44,
-            "remaining": 1955,
+            "currentValue": 46,
+            "remaining": 1953,
             "percentage": 2,
             "nextResetTime": 1797822038649
           },
@@ -90,8 +90,8 @@
             "unit": 6,
             "number": 1,
             "usage": 10000,
-            "currentValue": 6695,
-            "remaining": 3304,
+            "currentValue": 6696,
+            "remaining": 3303,
             "percentage": 66,
             "nextResetTime": 1798002198999
           }
@@ -120,5 +120,5 @@
     "note": "额度为估算（AMD 后台无公开查询 API），已用% 按 $/天折算，请以后台实际显示为准",
     "raw": {}
   },
-  "synced_at": "2026-12-21 06:41:03"
+  "synced_at": "2026-12-21 06:59:29"
 }
