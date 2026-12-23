@@ -1,5 +1,5 @@
 {
-  "queried_at": "2026-12-23 11:37:31",
+  "queried_at": "2026-12-23 15:38:35",
   "deepseek": {
     "ok": true,
     "currency": "CNY",
@@ -28,8 +28,8 @@
         "weekly_remaining_pct": 0,
         "interval_status": 1,
         "weekly_status": 2,
-        "interval_start_time": 1797997052,
-        "interval_end_time": 1798015052,
+        "interval_start_time": 1798011517,
+        "interval_end_time": 1798029517,
         "weekly_start_time": 1797487030,
         "weekly_end_time": 1798091830
       }
@@ -37,9 +37,9 @@
     "raw": {
       "model_remains": [
         {
-          "start_time": 1797997052085,
-          "end_time": 1798015052085,
-          "remains_time": 17999992,
+          "start_time": 1798011517004,
+          "end_time": 1798029517004,
+          "remains_time": 17999996,
           "current_interval_total_count": 0,
           "current_interval_usage_count": 0,
           "model_name": "general",
@@ -47,7 +47,7 @@
           "current_weekly_usage_count": 0,
           "weekly_start_time": 1797487030102,
           "weekly_end_time": 1798091830102,
-          "weekly_remains_time": 94778009,
+          "weekly_remains_time": 80313094,
           "current_interval_status": 1,
           "current_interval_remaining_percent": 100,
           "current_weekly_status": 2,
@@ -64,9 +64,9 @@
     "ok": true,
     "level": "lite",
     "hour5_used_pct": 0.0,
-    "weekly_used_pct": 100.0,
+    "weekly_used_pct": 0.0,
     "hour5_reset_at": null,
-    "weekly_reset_at": 1798002198,
+    "weekly_reset_at": 1798606998,
     "mcp_current": null,
     "mcp_remaining": null,
     "mcp_usage": null,
@@ -89,10 +89,10 @@
             "unit": 6,
             "number": 1,
             "usage": 10000,
-            "currentValue": 10006,
-            "remaining": 0,
-            "percentage": 100,
-            "nextResetTime": 1798002198999
+            "currentValue": 0,
+            "remaining": 10000,
+            "percentage": 0,
+            "nextResetTime": 1798606998999
           }
         ],
         "level": "lite"
@@ -117,23 +117,13 @@
     "used_pct": 0.0,
     "remaining_pct": 100.0,
     "note": "额度为估算（AMD 后台无公开查询 API），已用% 按 $/天折算，请以后台实际显示为准",
-    "raw": {
-      "2026-12-22": {
-        "in": 10011718,
-        "out": 25276,
-        "total": 10036994,
-        "calls": 60,
-        "models": [
-          "DeepSeek-V4.1-Flash"
-        ]
-      }
-    }
+    "raw": {}
   },
   "bailian": {
     "ok": true,
     "source": "cli",
     "official": true,
-    "month_used_pct": 3.08,
+    "month_used_pct": 4.12,
     "month_reset_at": 1800633600,
     "today": {
       "in": 0,
@@ -153,5 +143,5 @@
     },
     "note": ""
   },
-  "synced_at": "2026-12-23 11:37:32"
+  "synced_at": "2026-12-23 15:38:37"
 }
