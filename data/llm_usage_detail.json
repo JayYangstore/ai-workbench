@@ -1,20 +1,20 @@
 {
-  "queried_at": "2026-12-25 11:49:21",
+  "queried_at": "2026-12-25 15:50:20",
   "deepseek": {
     "ok": true,
     "currency": "CNY",
-    "total_balance": 31.52,
+    "total_balance": 29.34,
     "granted_balance": 0.0,
-    "topped_up_balance": 31.52,
+    "topped_up_balance": 29.34,
     "is_available": true,
     "raw": {
       "is_available": true,
       "balance_infos": [
         {
           "currency": "CNY",
-          "total_balance": "31.52",
+          "total_balance": "29.34",
           "granted_balance": "0.00",
-          "topped_up_balance": "31.52"
+          "topped_up_balance": "29.34"
         }
       ]
     }
@@ -24,12 +24,12 @@
     "models": [
       {
         "model_name": "general",
-        "interval_remaining_pct": 99,
-        "weekly_remaining_pct": 99,
+        "interval_remaining_pct": 57,
+        "weekly_remaining_pct": 92,
         "interval_status": 1,
         "weekly_status": 1,
-        "interval_start_time": 1798158624,
-        "interval_end_time": 1798176624,
+        "interval_start_time": 1798176683,
+        "interval_end_time": 1798194683,
         "weekly_start_time": 1798080852,
         "weekly_end_time": 1798685652
       }
@@ -37,9 +37,9 @@
     "raw": {
       "model_remains": [
         {
-          "start_time": 1798158624787,
-          "end_time": 1798176624787,
-          "remains_time": 6062632,
+          "start_time": 1798176683916,
+          "end_time": 1798194683916,
+          "remains_time": 9662258,
           "current_interval_total_count": 0,
           "current_interval_usage_count": 0,
           "model_name": "general",
@@ -47,11 +47,11 @@
           "current_weekly_usage_count": 0,
           "weekly_start_time": 1798080852440,
           "weekly_end_time": 1798685652440,
-          "weekly_remains_time": 515090285,
+          "weekly_remains_time": 500630782,
           "current_interval_status": 1,
-          "current_interval_remaining_percent": 99,
+          "current_interval_remaining_percent": 57,
           "current_weekly_status": 1,
-          "current_weekly_remaining_percent": 99
+          "current_weekly_remaining_percent": 92
         }
       ],
       "base_resp": {
@@ -63,9 +63,9 @@
   "zai": {
     "ok": true,
     "level": "lite",
-    "hour5_used_pct": 2.0,
+    "hour5_used_pct": 0.0,
     "weekly_used_pct": 3.0,
-    "hour5_reset_at": 1798173682,
+    "hour5_reset_at": null,
     "weekly_reset_at": 1798606998,
     "mcp_current": null,
     "mcp_remaining": null,
@@ -80,10 +80,9 @@
             "unit": 3,
             "number": 5,
             "usage": 2000,
-            "currentValue": 57,
-            "remaining": 1942,
-            "percentage": 2,
-            "nextResetTime": 1798173682057
+            "currentValue": 0,
+            "remaining": 2000,
+            "percentage": 0
           },
           {
             "type": "CREDIT_LIMIT",
@@ -124,7 +123,7 @@
     "ok": true,
     "source": "cli",
     "official": true,
-    "month_used_pct": 14.68,
+    "month_used_pct": 21.12,
     "month_reset_at": 1800633600,
     "today": {
       "in": 0,
@@ -142,5 +141,5 @@
     },
     "note": ""
   },
-  "synced_at": "2026-12-25 11:49:22"
+  "synced_at": "2026-12-25 15:50:21"
 }
