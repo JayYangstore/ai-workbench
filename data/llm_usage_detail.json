@@ -1,5 +1,5 @@
 {
-  "queried_at": "2026-12-28 00:21:32",
+  "queried_at": "2026-12-28 04:22:32",
   "deepseek": {
     "ok": true,
     "currency": "CNY",
@@ -28,8 +28,8 @@
         "weekly_remaining_pct": 56,
         "interval_status": 1,
         "weekly_status": 1,
-        "interval_start_time": 1798388493,
-        "interval_end_time": 1798406493,
+        "interval_start_time": 1798402953,
+        "interval_end_time": 1798420953,
         "weekly_start_time": 1798080852,
         "weekly_end_time": 1798685652
       }
@@ -37,9 +37,9 @@
     "raw": {
       "model_remains": [
         {
-          "start_time": 1798388493788,
-          "end_time": 1798406493788,
-          "remains_time": 17999998,
+          "start_time": 1798402953221,
+          "end_time": 1798420953221,
+          "remains_time": 17999995,
           "current_interval_total_count": 0,
           "current_interval_usage_count": 0,
           "model_name": "general",
@@ -47,7 +47,7 @@
           "current_weekly_usage_count": 0,
           "weekly_start_time": 1798080852440,
           "weekly_end_time": 1798685652440,
-          "weekly_remains_time": 297158650,
+          "weekly_remains_time": 282699214,
           "current_interval_status": 1,
           "current_interval_remaining_percent": 100,
           "current_weekly_status": 1,
@@ -63,9 +63,9 @@
   "zai": {
     "ok": true,
     "level": "lite",
-    "hour5_used_pct": 9.0,
+    "hour5_used_pct": 0.0,
     "weekly_used_pct": 8.0,
-    "hour5_reset_at": 1798396297,
+    "hour5_reset_at": null,
     "weekly_reset_at": 1798606998,
     "mcp_current": null,
     "mcp_remaining": null,
@@ -80,10 +80,9 @@
             "unit": 3,
             "number": 5,
             "usage": 2000,
-            "currentValue": 186,
-            "remaining": 1813,
-            "percentage": 9,
-            "nextResetTime": 1798396297012
+            "currentValue": 0,
+            "remaining": 2000,
+            "percentage": 0
           },
           {
             "type": "CREDIT_LIMIT",
@@ -142,5 +141,5 @@
     },
     "note": ""
   },
-  "synced_at": "2026-12-28 00:21:34"
+  "synced_at": "2026-12-28 04:22:33"
 }
