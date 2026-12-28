@@ -1,5 +1,5 @@
 {
-  "queried_at": "2026-12-28 20:26:07",
+  "queried_at": "2026-12-29 00:27:07",
   "deepseek": {
     "ok": true,
     "currency": "CNY",
@@ -28,8 +28,8 @@
         "weekly_remaining_pct": 54,
         "interval_status": 1,
         "weekly_status": 1,
-        "interval_start_time": 1798460769,
-        "interval_end_time": 1798478769,
+        "interval_start_time": 1798475228,
+        "interval_end_time": 1798493228,
         "weekly_start_time": 1798080852,
         "weekly_end_time": 1798685652
       }
@@ -37,9 +37,9 @@
     "raw": {
       "model_remains": [
         {
-          "start_time": 1798460769471,
-          "end_time": 1798478769471,
-          "remains_time": 17999993,
+          "start_time": 1798475228755,
+          "end_time": 1798493228755,
+          "remains_time": 17999992,
           "current_interval_total_count": 0,
           "current_interval_usage_count": 0,
           "model_name": "general",
@@ -47,7 +47,7 @@
           "current_weekly_usage_count": 0,
           "weekly_start_time": 1798080852440,
           "weekly_end_time": 1798685652440,
-          "weekly_remains_time": 224882962,
+          "weekly_remains_time": 210423677,
           "current_interval_status": 1,
           "current_interval_remaining_percent": 100,
           "current_weekly_status": 1,
@@ -105,7 +105,7 @@
     "provider": "amd",
     "model": "DeepSeek-V4-Flash",
     "today": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "in": 0,
       "out": 0,
       "total": 0,
@@ -123,7 +123,7 @@
     "ok": true,
     "source": "cli",
     "official": true,
-    "month_used_pct": 59.59,
+    "month_used_pct": 59.64,
     "month_reset_at": 1800633600,
     "today": {
       "in": 0,
@@ -141,5 +141,5 @@
     },
     "note": ""
   },
-  "synced_at": "2026-12-28 20:26:09"
+  "synced_at": "2026-12-29 00:27:09"
 }
