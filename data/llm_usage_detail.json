@@ -1,5 +1,5 @@
 {
-  "queried_at": "2027-01-01 01:08:27",
+  "queried_at": "2027-01-01 05:09:27",
   "deepseek": {
     "ok": true,
     "currency": "CNY",
@@ -28,25 +28,25 @@
         "weekly_remaining_pct": 100,
         "interval_status": 1,
         "weekly_status": 1,
-        "interval_start_time": 1798736908,
-        "interval_end_time": 1798754908,
-        "weekly_start_time": 1798736908,
-        "weekly_end_time": 1799341708
+        "interval_start_time": 1798751368,
+        "interval_end_time": 1798769368,
+        "weekly_start_time": 1798751368,
+        "weekly_end_time": 1799356168
       }
     ],
     "raw": {
       "model_remains": [
         {
-          "start_time": 1798736908908,
-          "end_time": 1798754908908,
+          "start_time": 1798751368741,
+          "end_time": 1798769368741,
           "remains_time": 17999996,
           "current_interval_total_count": 0,
           "current_interval_usage_count": 0,
           "model_name": "general",
           "current_weekly_total_count": 0,
           "current_weekly_usage_count": 0,
-          "weekly_start_time": 1798736908908,
-          "weekly_end_time": 1799341708908,
+          "weekly_start_time": 1798751368741,
+          "weekly_end_time": 1799356168741,
           "weekly_remains_time": 604799996,
           "current_interval_status": 1,
           "current_interval_remaining_percent": 100,
@@ -63,9 +63,9 @@
   "zai": {
     "ok": true,
     "level": "lite",
-    "hour5_used_pct": 1.0,
+    "hour5_used_pct": 0.0,
     "weekly_used_pct": 21.0,
-    "hour5_reset_at": 1798738854,
+    "hour5_reset_at": null,
     "weekly_reset_at": 1799211798,
     "mcp_current": null,
     "mcp_remaining": null,
@@ -80,10 +80,9 @@
             "unit": 3,
             "number": 5,
             "usage": 2000,
-            "currentValue": 32,
-            "remaining": 1967,
-            "percentage": 1,
-            "nextResetTime": 1798738854693
+            "currentValue": 0,
+            "remaining": 2000,
+            "percentage": 0
           },
           {
             "type": "CREDIT_LIMIT",
@@ -142,5 +141,5 @@
     },
     "note": ""
   },
-  "synced_at": "2027-01-01 01:08:29"
+  "synced_at": "2027-01-01 05:09:29"
 }
